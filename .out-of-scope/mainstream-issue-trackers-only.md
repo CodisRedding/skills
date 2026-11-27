@@ -1,5 +1,7 @@
 # Issue tracker integrations: GitHub, GitLab and local markdown only
 
+> **Fork note (CodisRedding/skills):** this fork adds a Jira template (`issue-tracker-jira.md`, via the Atlassian MCP) for its own use. Upstream's decision below still stands; expect this file to conflict when merging `upstream`.
+
 `setup-codis-redding-skills` offers first-class support for exactly three issue trackers, one per seed template in `skills/engineering/setup-codis-redding-skills/`:
 
 - **GitHub** (`issue-tracker-github.md`, via `gh`)
