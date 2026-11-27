@@ -10,5 +10,5 @@ contact_links:
     url: https://github.com/mattpocock/skills/discussions/categories/ideas
     about: Post it in Ideas. Read the out-of-scope notes first, most trackers are already ruled out.
   - name: Is my request out of scope?
-    url: https://github.com/mattpocock/skills/blob/main/SCOPE.md
+    url: https://github.com/codisredding/skills/blob/main/SCOPE.md
     about: The bar every issue must clear, and the requests this repo has already decided not to take.
