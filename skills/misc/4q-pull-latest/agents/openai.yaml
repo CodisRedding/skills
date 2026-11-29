@@ -1,0 +1,3 @@
+interface:
+  display_name: "4Q Pull Latest"
+  short_description: "Sync develop branches and submodule pins"
