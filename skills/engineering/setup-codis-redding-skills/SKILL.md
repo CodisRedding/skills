@@ -59,7 +59,9 @@ If it is installed, ask exactly one question:
 
 The defaults are the five canonical roles, each label string equal to its name: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. On **yes**, write them as-is. Only if the user says no, usually because their tracker already uses other names (e.g. `bug:triage` for `needs-triage`), collect the overrides so `triage` applies existing labels instead of creating duplicates.
 
-**Section C: Domain docs.** Default to **single-context** (one `GLOSSARY.md` + `docs/adr/` at the repo root). This fits almost every repo; write it without asking.
+**Section C: Domain docs.** Default to **single-context** (one `GLOSSARY.md` + `docs/adr/` at the repo root). This fits almost every repo, so make it the default answer.
+
+Ask one question: "Where should `GLOSSARY.md` and `docs/adr/` live? (default: the repo root)". The user may name an external folder (a personal notes folder, a shared docs repo or submodule). When they do, call it the **docs root**: write `docs/agents/domain.md` with a `## Where the docs live` section naming the docs root at the top, and replace the repo-root paths under "Before exploring, read these" and "File structure" with `<docs root>/...`. Skills that read `domain.md` then use the docs root. Never create the glossary or ADRs in the repo in that case.
 
 Offer **multi-context** (a root `GLOSSARY-MAP.md` pointing to per-context `GLOSSARY.md` files) only when exploration found monorepo signals. Then confirm which layout they want.
 
